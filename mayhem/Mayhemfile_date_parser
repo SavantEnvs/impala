@@ -1,0 +1,9 @@
+project: savantenvs/impala
+target: date_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/date_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_date_parser
+    libfuzzer: true
+    timeout: 10

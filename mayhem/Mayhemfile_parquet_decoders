@@ -1,0 +1,9 @@
+project: savantenvs/impala
+target: parquet_decoders
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/parquet_decoders/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_parquet_decoders
+    libfuzzer: true
+    timeout: 10

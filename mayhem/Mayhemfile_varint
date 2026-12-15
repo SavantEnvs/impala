@@ -1,0 +1,9 @@
+project: savantenvs/impala
+target: varint
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/varint/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_varint
+    libfuzzer: true
+    timeout: 10

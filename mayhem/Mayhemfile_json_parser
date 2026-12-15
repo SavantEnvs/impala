@@ -1,0 +1,9 @@
+project: savantenvs/impala
+target: json_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_json_parser
+    libfuzzer: true
+    timeout: 10
