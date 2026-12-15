@@ -1,0 +1,9 @@
+project: savantenvs/impala
+target: url_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/url_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_url_parser
+    libfuzzer: true
+    timeout: 10
